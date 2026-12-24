@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.venv/
+venv/
+.env
+
+# Local settings & API keys
+settings.json
+settings.json.tmp
+settings.json.damaged-*
+
+# Next.js / Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+__MACOSX/
